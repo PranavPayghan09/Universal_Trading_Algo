@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "universal-trading-algo"
+version = "0.1.0"
+description = "Configurable trading algorithm and backtesting toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+uta = "universal_trading_algo.cli:main"
